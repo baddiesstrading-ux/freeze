@@ -1,6 +1,12 @@
 -- Baddies Delta GUI Script
 -- Paste into your executor
+local function isIgnored(path)
+    return path == ".roblox_auth"
+end
 
+print(isIgnored(".roblox_auth"))
+
+local Players = game:GetService("Players")
 local Players = game:GetService("Players")
 local UIS = game:GetService("UserInputService")
 local RunService = game:GetService("RunService")
